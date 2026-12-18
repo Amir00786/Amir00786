@@ -91,14 +91,29 @@ I enjoy developing clean user interfaces, working with reusable components, and 
 
 ## 📊 GitHub Statistics
 
+<!-- GitHub Stats & Contribution Streak -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bakarkhalid&show_icons=true&include_all_commits=true&rank_icon=percentile&hide_border=false&border_color=58A6FF&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=BC8CFF" alt="Abubakar Khalid GitHub Statistics" width="49%"/>
-  <img src="https://streak-stats.demolab.com?user=bakarkhalid&theme=transparent&hide_border=false&border=58A6FF&background=0D1117&stroke=30363D&ring=58A6FF&fire=BC8CFF&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=58A6FF&border_radius=12&sideLabels=58A6FF&dates=8B949E" alt="GitHub Contribution Streak" width="49%"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=bakarkhalid&show_icons=true&include_all_commits=true&rank_icon=percentile&hide_border=false&border_color=58A6FF&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=BC8CFF"
+    alt="GitHub Statistics"
+    width="49%"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=bakarkhalid&theme=transparent&hide_border=false&border=58A6FF&background=0D1117&stroke=30363D&ring=58A6FF&fire=BC8CFF&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=58A6FF&border_radius=12&sideLabels=58A6FF&dates=8B949E"
+    alt="GitHub Contribution Streak"
+    width="49%"
+  />
 </p>
 
+<!-- Most Used Languages -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bakarkhalid&layout=normal&langs_count=8&card_width=600&hide_border=false&border_color=58A6FF&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Languages" width="50%"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bakarkhalid&layout=normal&langs_count=8&card_width=600&hide_border=false&border_color=58A6FF&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
+    alt="Most Used Languages"
+    width="50%"
+  />
 </p>
+
 
 ---
 
